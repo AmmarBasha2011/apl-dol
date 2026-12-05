@@ -1,0 +1,20 @@
+{
+  "name": "dol",
+  "package": "dol",
+  "version": "1.0.0",
+  "title": "مكتبة dol — مكتبة dol للغة APL للغة APL",
+  "description": "مكتبة dol للغة APL. كلمات عربية للغة APL تلف حزمة dol.",
+  "entry": "dol_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dol"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dol"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dol"
+}
