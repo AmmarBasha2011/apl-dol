@@ -3,7 +3,7 @@
  "package": "dol",
  "version": "1.0.0",
  "title": "مكتبة dol للغة APL",
- "description": "مكتبة dol للغة APL. كلمات عربية للغة APL تلف حزمة dol.",
+ "description": "طبقات كائنات البيانات بأسماء عربية: التدفّقات وأسماء السمات.",
  "entry": "dol_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
